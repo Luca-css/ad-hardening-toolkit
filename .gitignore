@@ -1,0 +1,15 @@
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Pester / test output
+testResults.xml
+coverage.xml
+
+# Relatórios gerados pelo audit_ad.ps1
+ad_audit_*.html
+ad_audit_*.csv
+reports/
